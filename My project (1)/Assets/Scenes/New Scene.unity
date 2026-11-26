@@ -349,6 +349,8 @@ GameObject:
   - component: {fileID: 1108132780}
   - component: {fileID: 1108132779}
   - component: {fileID: 1108132781}
+  - component: {fileID: 1108132783}
+  - component: {fileID: 1108132782}
   m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
@@ -399,6 +401,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2fabcbd69cf4a084c9c234eea17598a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ListPractice
+--- !u!114 &1108132782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108132778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29c8af80f11612d42902ff67790771ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClassPractice
+--- !u!114 &1108132783
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1108132778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51462f9d948b3e44c8dba5cdcdcea415, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FunctionPractice
 --- !u!1 &2001362407
 GameObject:
   m_ObjectHideFlags: 0
